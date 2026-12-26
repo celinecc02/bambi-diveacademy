@@ -198,6 +198,8 @@
   .help-row{margin-top:26px; padding-top:24px; border-top:1px solid rgba(0,0,0,.09); display:flex; align-items:center; justify-content:space-between; gap:18px;}
   .help-row p{font-size:14.5px; color:var(--gray-dark); line-height:1.7;}
   .btn.help{display:inline-flex; align-items:center; justify-content:center; gap:9px; background:#fff; color:#7d6400; border:1.5px solid var(--gold); min-height:46px; padding:11px 22px; white-space:nowrap;}
+  .help-act{display:flex; flex-direction:column; gap:7px; text-align:center; flex:none;}
+  .help-act small{font-size:13px; line-height:1.5; color:#a83222;}
   .btn.help:hover{background:#f4efd8;}
   .btn.help svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; flex:none;}
   .help-dlg{border:0; padding:0; margin:auto; border-radius:18px; width:min(460px,calc(100vw - 32px)); max-height:88vh; overflow:auto; color:var(--ink); box-shadow:0 24px 60px rgba(0,0,0,.28);}
@@ -485,8 +487,8 @@
         IG @bambibambi.cc　|　Email bambibambi.cc@gmail.com
       </p>
       <div class="help-row">
-        <p>已經報名或潛過的朋友，行程有問題、想退費，或身體不舒服</p>
-        <a class="btn help" id="helpOpen" href="https://line.me/R/oaMessage/%40232swqkb/?%E5%8F%8D%E6%98%A0%E5%95%8F%E9%A1%8C"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4.5 4v-4H4z"/><path d="M8 9.2h8M8 12.2h5"/></svg>需要幫忙</a>
+        <p><b>已經報名或潛過的朋友</b><br>這趟哪裡喜歡、哪裡可以更好，都可以直接跟我說</p>
+        <div class="help-act"><a class="btn help" id="helpOpen" href="https://line.me/R/oaMessage/%40232swqkb/?%E5%8F%8D%E6%98%A0%E5%95%8F%E9%A1%8C"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4.5 4v-4H4z"/><path d="M8 9.2h8M8 12.2h5"/></svg>反映問題</a><small>身體不舒服也按這裡</small></div>
       </div>
     </div>
     <div class="footer-bar"><span>BAMBI DIVE ACADEMY · Palau</span><span>08 · Contact</span></div>
@@ -556,14 +558,14 @@ document.querySelectorAll('.site-photo-gallery').forEach(function(gallery){
 <dialog class="help-dlg" id="helpDlg" aria-labelledby="helpTitle">
   <div class="help-in">
     <button type="button" class="help-x" id="helpClose" aria-label="關閉">&times;</button>
-    <h3 id="helpTitle" tabindex="-1" autofocus>哪裡需要我處理？</h3>
+    <h3 id="helpTitle" tabindex="-1" autofocus>直接跟我說</h3>
     <p class="help-sub" data-pc="選一個，看要怎麼傳給斑比">選一個會打開LINE，字先幫您打好，按傳送就可以</p>
     <a class="help-opt" data-msg="反映問題" href="https://line.me/R/oaMessage/%40232swqkb/?%E5%8F%8D%E6%98%A0%E5%95%8F%E9%A1%8C"><b>行程或服務有問題</b><span>集合、船上、裝備、潛導</span></a>
-    <a class="help-opt" data-msg="退費" href="https://line.me/R/oaMessage/%40232swqkb/?%E9%80%80%E8%B2%BB"><b>退費或改期</b><span>航班取消、臨時不能來</span></a>
+    <a class="help-opt" data-msg="退費" href="https://line.me/R/oaMessage/%40232swqkb/?%E9%80%80%E8%B2%BB"><b>想問退費或改期</b><span>航班取消、臨時不能來</span></a>
     <details class="help-opt urgent">
       <summary><b>身體不舒服</b><span>潛水後頭暈、關節痛、起疹子</span></summary>
       <div class="help-ub">
-        <p>先去急診，跟醫生說您最近有潛水</p>
+        <p>請先去急診，跟醫生說您最近有潛水</p>
         <a class="btn help-call" href="tel:+19196849111">打 DAN 潛水急救專線</a>
         <p class="help-tel">+1-919-684-9111，國際電話，英文</p>
         <a class="help-lnk" data-msg="反映問題" href="https://line.me/R/oaMessage/%40232swqkb/?%E5%8F%8D%E6%98%A0%E5%95%8F%E9%A1%8C">已經就醫，傳LINE給斑比</a>
