@@ -15,7 +15,7 @@
 <meta property="og:title" content="Why I Stayed in Palau | Founder's Story - BAMBI Dive Academy">
 <meta property="og:description" content="The story behind BAMBI Dive Academy: a first dive trip to Palau in 2014, a manta in German Channel, and coming back in 2023 to stay.">
 <meta property="og:url" content="https://celinecc02.github.io/bambi-diveacademy/founder-en.html">
-<meta property="og:image" content="https://celinecc02.github.io/bambi-diveacademy/founder-manta.jpg">
+<meta property="og:image" content="https://celinecc02.github.io/bambi-diveacademy/founder-manta-overhead.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" type="image/png" href="favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com">
@@ -142,6 +142,12 @@
   .story-text p:last-child{margin-bottom:0;}
   .story-text .story-end{color:var(--gold-deep); font-weight:700;}
   @media (max-width:820px){.story-grid{grid-template-columns:1fr; gap:24px;} .story-photo{max-width:420px; margin:0 auto; width:100%;} .story-text{padding:22px 18px;} .story-text p{font-size:14.5px; line-height:1.95;}}
+  .story-grid + .story-pair{margin-top:40px;}
+  .story-pair{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:40px;}
+  .story-item{display:flex; flex-direction:column; gap:24px;}
+  .story-item .story-text{flex:1;}
+  .story-close{margin-top:40px; text-align:center;}
+  @media (max-width:820px){.story-grid + .story-pair{margin-top:36px;} .story-pair{grid-template-columns:1fr; gap:36px;} .story-close{margin-top:24px;}}
 
   /* price note */
   .price-note{margin-top:22px; background:var(--white); border-radius:14px; padding:24px 28px; box-shadow:0 12px 30px rgba(40,40,40,.09); display:flex; gap:20px; align-items:center; justify-content:space-between; flex-wrap:wrap;}
@@ -208,14 +214,28 @@
     <p class="num">STORY</p>
     <div class="section-head"><h2>Why I Stayed in Palau</h2><p class="en">Founder's Story</p></div>
     <div class="story-grid">
-      <div class="story-photo"><img class="no-save" src="founder-manta.jpg" alt="A manta ray gliding overhead in German Channel - BAMBI Dive Academy Palau" loading="lazy"></div>
+      <div class="story-photo"><img class="no-save" src="founder-manta-overhead.jpg" alt="A manta ray gliding overhead, with Bambi on the lower left - BAMBI Dive Academy Palau" loading="lazy"></div>
       <div class="story-text">
         <p>In 2014, my family and I had just become Open Water divers.<br>For our very first dive trip abroad, we picked Palau.</p>
         <p>Back then, my buoyancy was a mess.<br>I kept bumping into the reef and kicking up clouds of sand.<br>One day, at the manta cleaning station in German Channel,<br>something big came gliding toward us.<br>It was a manta! SOOOO HUGE!!<br>It flew right over our heads, slow and graceful.<br>My mind went blank. Who am I? Is this real life?<br>It felt like time just stopped.<br>That was the first time I realized the ocean could give you a moment like that.<br>Over the next few years I dove in other places,<br>but Palau's underwater life is so rich, it keeps pulling you back.</p>
-        <p>In 2023, I came back to Palau,<br>and the life in this ocean amazed me all over again.<br>So I decided to stay,<br>to really enjoy this ocean, and to share it.</p>
-        <p>From the beginner who used to bump into the reef<br>to someone who lives with this ocean every day.<br>Here I share my dive days, little bits of island life,<br>and all the lively, warm moments in between.</p>
-        <p class="story-end">Enjoying this ocean, and sharing it with you 🇵🇼<br>Rooted on land, Drawn to the ocean.</p>
       </div>
+    </div>
+    <div class="story-pair">
+      <div class="story-item">
+        <div class="story-photo"><img class="no-save" src="founder-manta-wing.jpg" alt="A manta ray lifting its wing, with Bambi by the reef - BAMBI Dive Academy Palau" loading="lazy"></div>
+        <div class="story-text">
+          <p>In 2023, I came back to Palau,<br>and the life in this ocean amazed me all over again.<br>So I decided to stay,<br>to really enjoy this ocean, and to share it.</p>
+        </div>
+      </div>
+      <div class="story-item">
+        <div class="story-photo"><img class="no-save" src="founder-manta-sharing.jpg" alt="Bambi steadying a fellow diver as a manta ray swims by - BAMBI Dive Academy Palau" loading="lazy"></div>
+        <div class="story-text">
+          <p>From the beginner who used to bump into the reef<br>to someone who lives with this ocean every day.<br>Here I share my dive days, little bits of island life,<br>and all the lively, warm moments in between.</p>
+        </div>
+      </div>
+    </div>
+    <div class="story-text story-close">
+      <p class="story-end">Enjoying this ocean, and sharing it with you 🇵🇼<br>Rooted on land, Drawn to the ocean.</p>
     </div>
     <div class="back-row"><a href="https://lin.ee/UnXM6Xm" class="btn primary">Chat on LINE</a></div>
     <div class="back-row" style="margin-top:16px"><a href="en.html" class="back-home">← Back to home</a></div>
